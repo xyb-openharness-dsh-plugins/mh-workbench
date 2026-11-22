@@ -1,0 +1,5 @@
+- insert:
+    - id: mh-main
+      name: "@xyb-community/mh-workbench"
+      config:
+        root: !!js dshHomePath('mh')

@@ -1,0 +1,46 @@
+{
+  "topic": "malignant hyperthermia",
+  "year": "2026",
+  "snapshotDate": "2026-11-22",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "恶性高热",
+      "note": "中文标准名"
+    },
+    {
+      "keyword": "Malignant Hyperthermia",
+      "note": "英文标准全称"
+    },
+    {
+      "keyword": "Malignant hyperpyrexia",
+      "note": "英文规范别名"
+    },
+    {
+      "keyword": "Dantrolene",
+      "note": "特异拮抗药物丹曲林"
+    },
+    {
+      "keyword": "RYR1",
+      "note": "主要致病突变基因"
+    }
+  ],
+  "perSourceLimit": 200,
+  "recordCount": 87,
+  "dbCount": 87,
+  "sourceStatusRows": 30,
+  "relevantCount": 46,
+  "honesty": {
+    "offlineCorpora": "ChiCTR/CDE/CTV 离线语料仅胰腺癌覆盖；MH 只依赖在线通道终态，见 source_statuses 表",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "88b6ed6517bc23cff8e29bcd2b7aa658c97b41562fef0f621e04a6ce0c550f88"
+    },
+    "mh_trials_2026.sqlite": {
+      "sha256": "09c467950663e53017d3a32c0cfdc876a70ffe690424969644351782819131bb"
+    }
+  }
+}

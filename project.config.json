@@ -1,0 +1,28 @@
+{
+  "packageName": "@xyb-community/mh-workbench",
+  "title": "小温宝 HeatPal · 恶性高热（MH）患者、家系与照护者工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/mh-workbench",
+  "description": "恶性高热（MH · 小温宝 HeatPal）患者、家系与照护者的本机优先工作台：四组8项监测指标（骨骼肌/高代谢/电解质酸中毒/呼吸与肾）、恶性高热发作与抢救流水记录（mh_events/rescue_events）、丹曲林急救用药与体外骨骼肌挛缩试验（IVCT/CHCT）管理、RYR1/CACNA1S致病基因与终身麻醉安全警示",
+  "slug": "mh",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "恶性高热（MH）易感者/发作幸存者、RYR1/CACNA1S致病基因携带者、家系成员及临床麻醉重症团队",
+  "scenario": "全麻围术期或劳力高热发作后急性抢救复苏记录、ICU维持与横纹肌溶解随访、IVCT活检与基因突变建档、日常终身麻醉安全预警卡生成",
+  "coreFlow": [
+    "进入工作台并配置本机病历持久化安全目录",
+    "录入并查看CK、Mb、体温峰值T_MAX、呼气末EtCO2、血钾K+、血乳酸Lac、血气pH、肌酐Cr等8项核心指标",
+    "记录MH发作事件、丹曲林抢救用药、IVCT挛缩试验、基因筛查与麻醉预警卡",
+    "检索匹配MH临床试验并导出复诊沟通与终身麻醉警示"
+  ],
+  "completion": "完成MH高代谢指标追踪、发作与抢救复盘、基因与活检档案建立、临床试验精准匹配及终身麻醉安全卡导出，全量持久化于本机SQLite",
+  "disease": {
+    "name": "恶性高热",
+    "en": "Malignant Hyperthermia",
+    "slug": "mh",
+    "brandZh": "小温宝",
+    "brandEn": "HeatPal",
+    "catalogNo": "46",
+    "logoChar": "温",
+    "icd10": "T88.3"
+  }
+}
